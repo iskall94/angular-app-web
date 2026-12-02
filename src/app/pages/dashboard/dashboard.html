@@ -1,0 +1,12 @@
+<h1>Dashboard</h1>
+
+<div class="row">
+  @for (stat of stats; track stat.title) {
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>{{ stat.title }}</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>{{ stat.value }}</mat-card-content>
+    </mat-card>
+  }
+</div>

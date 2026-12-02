@@ -1,0 +1,11 @@
+.container {
+  height: calc(100vh - 64px); // full height minus the toolbar
+}
+
+mat-sidenav {
+  width: 220px;
+}
+
+.content {
+  padding: 16px;
+}

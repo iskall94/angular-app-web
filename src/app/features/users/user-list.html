@@ -1,0 +1,9 @@
+<h1>Users</h1>
+
+<ul>
+  @for (user of users(); track user.id) {
+    <li>{{ user.firstName }} {{ user.lastName }} ({{ user.email }})</li>
+  } @empty {
+    <li>Loading or no users.</li>
+  }
+</ul>
